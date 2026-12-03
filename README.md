@@ -38,7 +38,7 @@ docker run -d --name wsd13ko-v2 -p 127.0.0.1:18383:80 wsd13ko:v2
 브라우저에서 http://127.0.0.1:18383 에 접속하면 `Release v2 is online.`이 표시됩니다.
 
 - `-p 127.0.0.1:18383:80` : 내 PC(127.0.0.1)의 18383번 포트를 컨테이너 내부 Nginx의 80번 포트에 연결
-- v1을 실행하려면 `git checkout d4047ea -- index.html`로 v1 파일을 꺼낸 뒤 `wsd13ko:v1` 태그로 빌드하고 18381 포트로 실행합니다. 확인 후 `git checkout master -- index.html`로 되돌립니다.
+- v1을 실행하려면 `git checkout d4047ea -- index.html`로 v1 파일을 꺼낸 뒤 `wsd13ko:v1` 태그로 빌드하고 18381 포트로 실행합니다. 확인 후 `git checkout main -- index.html`로 되돌립니다.
 
 ### 실습에서 사용한 이름과 포트
 
