@@ -21,6 +21,13 @@ COPY index.html /usr/share/nginx/html/index.html
 
 ## 실행 방법
 
+### 저장소 받기
+
+```bash
+git clone https://github.com/202117321antaehyoung/web-design-assignment3-Docker-202117321.git
+cd web-design-assignment3-Docker-202117321
+```
+
 Docker Desktop(또는 Docker Engine)을 실행한 뒤 이 폴더에서 터미널을 엽니다.
 
 ```bash
